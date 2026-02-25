@@ -1,0 +1,8 @@
+Before your message, I had a vague understanding about acceptance, but now it's very clear about the conditions and situation. My first reaction is that acceptance is very important being part of agreement (offer and acceptance) to form a contract.  
+
+Here is the answers to your questions:
+Q1. no contract formed. the counter offer kills the original offer. there is no acceptance of offer.
+Q2. In the case of email, acceptance is effective when the offeror receives it. Postal rule does not apply. It will be effective the next day during office hour when offeror sees the email.
+Q3. last shot doctrine. the last terms and conditions sent by one party before they execute the obligations will be applied by the court. this is using action to mean acceptance of offer.
+Q4. No. In the case of Felthouse vs Bindley, the uncle said if I don't hear from the reply from nephew then the horse will belong to him. But the court determines that silence does not constitute acceptance and this is no agreement. In this case, Party B remains silent to the offer, and there is no acceptance or agreement.
+Q5. Postal rule means the acceptance is effective once the letter is posted into the mailbox, even though the offeror has not received it yet. The conditions are that (1) post method must be reasonable (2) offeror does not exclude postal rule explicitly in advance (3) the letter must be properly addressed and stamped. I think the rule is fair and it is protecting the offeree's interest because the offeror will be in a passive position during the delivery time, and the offeree can choose to post the letter and make it binding to the offeror, or choose to remain silent so there's no acceptance.
