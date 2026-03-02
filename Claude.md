@@ -20,3 +20,13 @@ This files provides guidance to Claude when working in this repository.
 文章末尾：必须包括3-5道问题考验我是否真正理解。
 行文风格：清晰、有深度、避免空洞的教科书腔调，像一个懂行的朋友在讲解。
 
+每日学习流程 / Daily Study Routine
+
+当用户说 "this is a fresh/new day"（新的一天）时，按以下顺序执行：
+1. **First 20 mins — Anki Review（必做，不可跳过）：** 对所有已完成课题进行 spaced repetition 复习。这是同时记住 12 个科目的关键。
+2. **Next 80 mins — New Material：** 学习本周科目的新内容。阅读教材/手册章节，边学边制作 Anki 卡片（重点规则、定义、法律条文）。
+3. **Final 20 mins — One-Page Summary（当用户说 "end this day"）：** 从记忆中写出一页总结，不看笔记。这是 active recall 练习，暴露真正记住了什么 vs 以为记住了什么。
+
+当用户说 "I am going to end this day"（结束今天）时：
+- 立即进入 one-page summary 环节，引导用户从记忆中回顾当天所学内容。
+
