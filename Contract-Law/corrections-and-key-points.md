@@ -32,7 +32,26 @@
 
 ---
 
-### 5. Apparent Authority — Structure answers around the 3 conditions
+### 5. SGA 1979 Necessaries — 必须分析 BOTH limbs
+- **你的错误 (08response Q1):** 只分析了 "suitable to condition in life"，忽略了 "actual requirements at the time"
+- **正确做法：** SGA 1979 定义有**两个 limbs**，缺一不可：
+  1. Suitable to the **condition in life** of the minor
+  2. To his **actual requirements at the time** of sale and delivery
+- **教训：** Michael 已有 3 件 blazer → fails limb 2 → not necessaries → not binding
+
+### 6. "Necessaries" (SGA 1979) vs "Contract of Service for Minor's Benefit" — 两个不同的 exception
+- **你的错误 (08response Q2):** 把 singing lessons (contract of service) 说成 "contract for necessaries"
+- **正确区分：**
+  - **Exception (a) — Necessaries:** SGA 1979 定义，适用于 goods and services。Test = suitable to condition in life + actual requirements
+  - **Exception (b) — Contract of service for minor's benefit:** 主要指 employment/apprenticeship。Test = on the whole, more favourable to the minor
+- 两个 exception 有不同的 legal test，不能混用
+
+### 7. Mental Incapacity — Condition (b) 方向写反了 + "知道" ≠ "滥用"
+- **你的错误 (08response Q3):** 写 "the other side **does not know**" — 方向反了
+- **正确 condition (b):** The other party **knew** of the incapacity
+- **额外注意：** The test is about **knowledge/awareness**, NOT about abuse or bad faith. 即使对方没有恶意，只要他 knew，合同就 voidable。
+
+### 8. Apparent Authority — Structure answers around the 3 conditions
 - **你的问题 (07response Q3):** 分析方向正确但不够 doctrinal — 说 "Abba Ltd has both express and apparent authority to sell at above £500 only"
 - **更好的答题方式：** 直接说 "Condition 1 (representation) is not satisfied because Paul told Nigel about the £500 limit — therefore no apparent authority." 永远围绕三个条件逐一分析。
 

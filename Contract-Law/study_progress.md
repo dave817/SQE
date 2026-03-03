@@ -1,6 +1,6 @@
 # Study Progress — Contract Law Manual (SQE Preparation)
 
-**Last updated:** 2026-03-03
+**Last updated:** 2026-03-04
 **Student background:** 10 years Hong Kong legal experience (3 years paralegal, 4 years commercial/operations manager handling legal & compliance at a startup, ~2 years head of legal & compliance at a single family office/UHNI). No formal law degree. Strong practical instincts, needs systematic doctrinal framework and case law precision.
 
 ---
@@ -38,16 +38,25 @@
 
 ---
 
-## Where I Left Off
-
 ### Chapter 5: Capacity (08.md)
 - **08.md** — Minors (not bound except: necessaries under SGA 1979 + contracts of service for benefit), mental incapacity (voidable if couldn't understand + other party knew), corporations (registered companies — ultra vires bindable if good faith under CA 2006; statutory corporations — ultra vires void; LLPs — unlimited capacity).
+- **08response.md** — Answered Q1-Q4. ~85% mastery after corrections. Strengths: trading contract distinction, corporation capacity comparison. Gaps (corrected): missed SGA 1979 "actual requirements" limb in Q1; conflated "necessaries" with "contract of service for benefit" in Q2; stated mental incapacity condition (b) backwards ("does not know" instead of "knew") in Q3; also clarified that the test is knowledge not abuse/bad faith.
 
-**Still to be generated:**
-- Chapter 3 Anki review (covering Part 1 + Part 2) — deferred by student
-- Chapter 4 Anki review — deferred
-- Chapter 5 response + review pending
-- Next: Chapter 6 — Contents of a Contract
+**Key cases covered:** Proform Sports Management v Proactive Sports Management [2006]
+
+---
+
+## Where I Left Off
+
+### Chapter 6: Contents of a Contract (09.md + 10.md)
+- **09.md** — Part 1: Express terms — incorporation (signature: L'Estrange v Graucob [1934]; reasonable notice: Olley v Marlborough Court Hotel [1949] timing, Chapelton v Barry UDC [1940] contractual document, Thornton v Shoe Lane Parking [1971] red hand/onerous clauses; previous consistent course of dealing). Classification (condition — root, election to terminate + damages; warranty — subsidiary, damages only; innominate term — Hong Kong Fir Shipping v Kawasaki [1962], effect of breach test: substantially whole benefit lost → terminate, otherwise → damages only).
+- **10.md** — Part 2: Implied terms — common law (custom cannot override express terms; in fact/officious bystander "Oh of course!"; in law/Liverpool City Council v Irwin [1977]). Statute: SGA 1979 B2B goods (s 12 title, s 13 description/Re Moore v Landauer, s 14(2) satisfactory quality, s 14(3) fitness for purpose, s 15 sample); SGSA 1982 B2B services (s 13 care & skill, s 14 time, s 15 price); CRA 2015 trader→consumer (goods s 9-11,13 + services s 49,52 + 3-tier remedies: 30-day short-term right to reject goods only → repair/replace → price reduction/final reject).
+
+**Still to be done:**
+- Chapter 3-5 Anki review — deferred, scheduled for next session
+- Chapter 6 Part 1 response (09response.md) — pending
+- Chapter 6 Part 2 response (10response.md) — pending
+- Next: Chapter 7 — Exemption Clauses
 
 ---
 
@@ -69,16 +78,15 @@
 - Confuses Williams v Roffey "practical benefit" rule with third-party duty rule — important to distinguish these as separate doctrines
 - **Critical:** Got "shield not sword" backwards in promissory estoppel — thought creditor uses it, but it's the debtor who raises it as defence
 - Assumes Williams v Roffey practical benefit extends to "accept less" — it does not under current law
+- **SGA 1979 necessaries:** tends to only analyse "condition in life" limb and miss "actual requirements at time" — must check BOTH
+- **Conflates exceptions:** mixed up "necessaries" (SGA 1979) with "contract of service for minor's benefit" — two distinct exceptions with different tests
+- **Mental incapacity condition (b):** wrote it backwards ("does not know" instead of "knew") — and added "abuse" gloss, but the test is purely about awareness, not motive
 
 ---
 
 ## Remaining Chapters in Contract Law Manual
 
-After completing Chapter 3, the following chapters remain:
-
-- **Chapter 4:** Parties (Privity, Contracts (Rights of Third Parties) Act 1999)
-- **Chapter 5:** Capacity
-- **Part 2 — Contents:** Chapter 6 (Contents), Chapter 7 (Exemption Clauses)
+- **Chapter 7:** Exemption Clauses
 - **Part 3 — Remedies:** Chapter 8 (Damages), Chapter 9 (Equitable and Other Remedies)
 - **Part 4 — Termination**
 - **Part 5 — Vitiating Factors:** Chapter 12 (Misrepresentation), Chapter 13 (Duress and Undue Influence), Chapter 14 (Mistake and Illegality)
