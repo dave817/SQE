@@ -1,6 +1,6 @@
 # Study Progress — Contract Law Manual (SQE Preparation)
 
-**Last updated:** 2026-03-02
+**Last updated:** 2026-03-03
 **Student background:** 10 years Hong Kong legal experience (3 years paralegal, 4 years commercial/operations manager handling legal & compliance at a startup, ~2 years head of legal & compliance at a single family office/UHNI). No formal law degree. Strong practical instincts, needs systematic doctrinal framework and case law precision.
 
 ---
@@ -30,17 +30,24 @@
 
 ---
 
-## Where I Left Off
-
-**06response.md** — Answered Q1-Q5. ~75% mastery. Strengths: Pinnel's Case / Foakes v Beer understood, suspensory nature of estoppel grasped, C(RTP)A 1999 applied correctly. Critical gap: got "shield not sword" backwards — said creditor uses estoppel, but it's the debtor/promisee who uses it as defence. Also: Williams v Roffey practical benefit does NOT apply to "accept less" — student argued it should, but current law says no.
-
 ### Chapter 4: Parties — Agency (07.md)
 - **07.md** — Agency: actual authority (express + implied), apparent/ostensible authority (3 conditions: representation by principal, reliance by third party, alteration of position). Paul/Abba Ltd/Nigel example. Agent drops out of picture. Agency ≠ exception to privity.
+- **07response.md** — Answered Q1-Q4. ~80% mastery. Strengths: implied authority correctly identified, apparent authority 3 conditions listed accurately, two-layer analysis in Q4 (principal bound + agent breach). Gap: Q3 analysis direction correct but reasoning should be more doctrinal — should explicitly say "condition 1 (representation) fails" rather than describing authority Abba Ltd "has".
+
+**Key cases covered:** Proform Sports Management Ltd v Proactive Sports Management [2006] (Wayne Rooney case)
+
+---
+
+## Where I Left Off
+
+### Chapter 5: Capacity (08.md)
+- **08.md** — Minors (not bound except: necessaries under SGA 1979 + contracts of service for benefit), mental incapacity (voidable if couldn't understand + other party knew), corporations (registered companies — ultra vires bindable if good faith under CA 2006; statutory corporations — ultra vires void; LLPs — unlimited capacity).
 
 **Still to be generated:**
 - Chapter 3 Anki review (covering Part 1 + Part 2) — deferred by student
 - Chapter 4 Anki review — deferred
-- Chapter 5: Capacity
+- Chapter 5 response + review pending
+- Next: Chapter 6 — Contents of a Contract
 
 ---
 

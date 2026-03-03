@@ -2,7 +2,7 @@
 
 **Purpose:** 这是一个持续更新的文档，记录你在学习过程中需要纠正的错误、容易混淆的概念、以及必须记住的法律规则和案例。每次 Anki review 时优先复习这里标记的内容。
 
-**Last updated:** 2026-03-02
+**Last updated:** 2026-03-03
 
 ---
 
@@ -29,6 +29,12 @@
 ### 4. Williams v Roffey does NOT apply to "accept less"
 - **你的错误：** 认为 practical benefit 原则也应该适用于 alteration promises to accept less
 - **现行法律：** Williams v Roffey **only** applies to promises to pay **more**. For promises to accept **less**, the framework is: Pinnel's Case → common law exception (something different) → promissory estoppel. SQE 答题必须按现行法律。
+
+---
+
+### 5. Apparent Authority — Structure answers around the 3 conditions
+- **你的问题 (07response Q3):** 分析方向正确但不够 doctrinal — 说 "Abba Ltd has both express and apparent authority to sell at above £500 only"
+- **更好的答题方式：** 直接说 "Condition 1 (representation) is not satisfied because Paul told Nigel about the £500 limit — therefore no apparent authority." 永远围绕三个条件逐一分析。
 
 ---
 
@@ -77,11 +83,16 @@
 | **Foakes v Beer [1884]** | Part payment of debt ≠ consideration for promise to accept less (Pinnel's Case rule) |
 | **Central London Property Trust v High Trees House [1947]** | Promissory estoppel — shield not sword, suspensory, clean hands |
 
-### Chapter 4: Privity
+### Chapter 4: Privity & Agency
 | Case | Rule |
 |------|------|
 | **Tweddle v Atkinson [1861]** | Third party cannot enforce contract even if expressly named as beneficiary |
 | **C(RTP)A 1999** | Statutory exception: s 1(1)(a) express provision, s 1(1)(b) purports to confer benefit, s 1(2) true construction override, must be identified by name or class |
+
+### Chapter 5: Capacity
+| Case | Rule |
+|------|------|
+| **Proform Sports Management v Proactive Sports Management [2006]** | "Wayne Rooney case" — agent contract ≠ contract for necessaries; minor could terminate |
 
 ---
 
@@ -109,3 +120,9 @@
 ### Privity of Contract
 - Only parties have rights/obligations (Tweddle v Atkinson)
 - C(RTP)A 1999: third party can enforce if s 1(1)(a) or s 1(1)(b) + s 1(2) + identified by name or class
+
+### Capacity
+- **Minors:** Not bound, EXCEPT: (a) necessaries (SGA 1979 — suitable to condition in life + actual requirements at time), (b) contracts of service on the whole for their benefit. Trading contracts ≠ necessaries.
+- **Mental incapacity / intoxication:** Voidable IF: (a) couldn't understand transaction + (b) other party knew. Both required.
+- **Corporations:** Registered (CA 2006) — ultra vires bindable if good faith | Statutory — ultra vires = void (no exception) | LLP — unlimited capacity
+- **Unincorporated associations** — not legal persons; only actual contracting individual is liable
